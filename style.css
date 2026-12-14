@@ -1,0 +1,74 @@
+
+body {
+  background-color: #eaf1fa;
+  font-family: Arial;
+  color: #26364a;
+  margin: 30px;
+}
+
+h1 {
+  background-color: #17365d;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+h2 {
+  color: #17365d;
+}
+
+h3 {
+  color: #52749a;
+}
+
+h4 {
+  color: #315d8a;
+}
+
+p {
+  line-height: 1.5;
+}
+
+a {
+  color: #315d8a;
+}
+
+a:hover {
+  color: #17365d;
+}
+
+.my-work {
+  margin-top: 25px;
+}
+
+.work-card {
+  background-color: white;
+  padding: 20px;
+  margin-top: 25px;
+  margin-bottom: 25px;
+  border: 1px solid #cbd9e8;
+  border-radius: 10px;
+}
+
+iframe {
+  width: 100%;
+  height: 450px;
+  border: none;
+  margin-top: 10px;
+}
+
+.work-card img {
+  width: 100%;
+  margin-top: 10px;
+}
+
+.reflection {
+  background-color: #d4e3f3;
+  padding: 20px;
+  margin-top: 25px;
+  border-radius: 10px;
+}
+
+details {
+  margin-top: 15px;
+}
